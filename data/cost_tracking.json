@@ -1,0 +1,211 @@
+{
+  "total_requests": 29,
+  "total_input_tokens": 72696,
+  "total_output_tokens": 5732,
+  "total_cost": 0.047418919999999996,
+  "requests_history": [
+    {
+      "timestamp": "2026-03-12T12:22:51.940879",
+      "question": "wenext means",
+      "input_tokens": 1713,
+      "output_tokens": 77,
+      "cost": 0.0010715
+    },
+    {
+      "timestamp": "2026-03-12T12:56:45.111147",
+      "question": "hi",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0.0
+    },
+    {
+      "timestamp": "2026-03-12T12:57:29.072768",
+      "question": "what company does",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0.0
+    },
+    {
+      "timestamp": "2026-03-12T13:45:03.262297",
+      "question": "what does this company do",
+      "input_tokens": 1635,
+      "output_tokens": 198,
+      "cost": 0.00112107
+    },
+    {
+      "timestamp": "2026-03-12T13:45:38.514657",
+      "question": "what do they do",
+      "input_tokens": 1684,
+      "output_tokens": 192,
+      "cost": 0.0011452399999999998
+    },
+    {
+      "timestamp": "2026-03-12T13:46:16.969365",
+      "question": "do they do whatsapp automation",
+      "input_tokens": 2107,
+      "output_tokens": 128,
+      "cost": 0.0013442499999999997
+    },
+    {
+      "timestamp": "2026-03-12T16:55:31.876506",
+      "question": "what does this company do",
+      "input_tokens": 1607,
+      "output_tokens": 122,
+      "cost": 0.00104451
+    },
+    {
+      "timestamp": "2026-03-16T10:52:16.540696",
+      "question": "what does photonx do",
+      "input_tokens": 1942,
+      "output_tokens": 172,
+      "cost": 0.00128166
+    },
+    {
+      "timestamp": "2026-03-16T10:52:46.360835",
+      "question": "photonx and wenext companys same",
+      "input_tokens": 1820,
+      "output_tokens": 121,
+      "cost": 0.00116939
+    },
+    {
+      "timestamp": "2026-03-16T11:01:45.666073",
+      "question": "wenext mainly serves what",
+      "input_tokens": 1640,
+      "output_tokens": 65,
+      "cost": 0.0010189499999999998
+    },
+    {
+      "timestamp": "2026-03-16T11:34:03.285326",
+      "question": "what is the pricing for the whatsapp services",
+      "input_tokens": 2281,
+      "output_tokens": 130,
+      "cost": 0.00144849
+    },
+    {
+      "timestamp": "2026-03-16T12:45:03.000990",
+      "question": "what is pricing for whatsapp services",
+      "input_tokens": 3509,
+      "output_tokens": 252,
+      "cost": 0.0022693899999999996
+    },
+    {
+      "timestamp": "2026-03-16T14:15:05.050600",
+      "question": "what is their vision and mission",
+      "input_tokens": 3130,
+      "output_tokens": 190,
+      "cost": 0.0019968
+    },
+    {
+      "timestamp": "2026-03-16T14:17:44.764302",
+      "question": "what is pricing for services",
+      "input_tokens": 2509,
+      "output_tokens": 259,
+      "cost": 0.00168492
+    },
+    {
+      "timestamp": "2026-03-16T14:20:11.503371",
+      "question": "what are business plans",
+      "input_tokens": 3118,
+      "output_tokens": 175,
+      "cost": 0.00197787
+    },
+    {
+      "timestamp": "2026-03-16T14:22:37.664024",
+      "question": "can u show me plans",
+      "input_tokens": 3344,
+      "output_tokens": 284,
+      "cost": 0.00219732
+    },
+    {
+      "timestamp": "2026-03-16T14:23:34.021047",
+      "question": "sprint plan",
+      "input_tokens": 3102,
+      "output_tokens": 288,
+      "cost": 0.0020577
+    },
+    {
+      "timestamp": "2026-03-16T14:23:48.980740",
+      "question": "launch plan",
+      "input_tokens": 3252,
+      "output_tokens": 210,
+      "cost": 0.00208458
+    },
+    {
+      "timestamp": "2026-03-16T14:27:09.742117",
+      "question": "what is pricing plan for whatsapp services",
+      "input_tokens": 3356,
+      "output_tokens": 247,
+      "cost": 0.0021751699999999997
+    },
+    {
+      "timestamp": "2026-03-16T15:12:00.878393",
+      "question": "what is pricing plan for whatsapp services",
+      "input_tokens": 3432,
+      "output_tokens": 225,
+      "cost": 0.00220263
+    },
+    {
+      "timestamp": "2026-03-16T15:53:03.921921",
+      "question": "can u explain me what is wenext and how does it work",
+      "input_tokens": 2804,
+      "output_tokens": 342,
+      "cost": 0.00192454
+    },
+    {
+      "timestamp": "2026-03-16T16:33:23.477946",
+      "question": "what is pricing for wenext",
+      "input_tokens": 3026,
+      "output_tokens": 202,
+      "cost": 0.00194492
+    },
+    {
+      "timestamp": "2026-03-16T17:05:14.572702",
+      "question": "what is pricing for wenext",
+      "input_tokens": 2958,
+      "output_tokens": 304,
+      "cost": 0.00198538
+    },
+    {
+      "timestamp": "2026-03-16T17:21:13.071604",
+      "question": "what is pricing for wenext plans",
+      "input_tokens": 2990,
+      "output_tokens": 214,
+      "cost": 0.00193316
+    },
+    {
+      "timestamp": "2026-03-16T17:40:48.819522",
+      "question": "what is pricing for wenext",
+      "input_tokens": 3169,
+      "output_tokens": 287,
+      "cost": 0.0020964399999999998
+    },
+    {
+      "timestamp": "2026-03-16T18:09:29.819822",
+      "question": "what are pricing for wenext services",
+      "input_tokens": 3118,
+      "output_tokens": 200,
+      "cost": 0.00199762
+    },
+    {
+      "timestamp": "2026-03-16T18:10:08.418910",
+      "question": "what are services available for the wenext",
+      "input_tokens": 2754,
+      "output_tokens": 296,
+      "cost": 0.0018586999999999998
+    },
+    {
+      "timestamp": "2026-03-16T18:10:53.906569",
+      "question": "what are plans available",
+      "input_tokens": 3494,
+      "output_tokens": 208,
+      "cost": 0.0022257799999999997
+    },
+    {
+      "timestamp": "2026-03-16T18:11:54.433850",
+      "question": "what are plans available and prices",
+      "input_tokens": 3202,
+      "output_tokens": 344,
+      "cost": 0.00216094
+    }
+  ]
+}
